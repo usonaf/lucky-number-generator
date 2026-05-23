@@ -1,0 +1,54 @@
+{
+  "name": "Generador de Número de la Suerte",
+  "description": "Genera tu número de la suerte del 0 al 9, color y un combo aleatorio del día. Una herramienta divertida para tus juegos móviles, con foco en el entretenimiento y el juego responsable.",
+  "theme": "generator",
+  "design_theme": "aperture-lab",
+  "structure_preset": "precision-bento",
+  "render_direction": "signal-bento",
+  "page_blueprint": "briefing-board",
+  "language": "es",
+  "country": "AR",
+  "url": null,
+  "expected_url": "https://lucky-number-generator.onrender.com",
+  "created": "2026-05-23T00:43:17.441611+00:00",
+  "owner_user_id": "user-1774822953462",
+  "owner_username": "admin",
+  "owner_display_name": "Administrator",
+  "provider_space_id": "provider-space",
+  "provider_space_name": "Provider space",
+  "status": "failed",
+  "run_id": "run-1779495708244",
+  "external_site_request_id": null,
+  "external_client_ref": null,
+  "external_source_label": null,
+  "source_type": "generated",
+  "publish_target": "render",
+  "mode": "production",
+  "github": {
+    "status": "pending"
+  },
+  "deployment": {
+    "status": "failed"
+  },
+  "qa": {
+    "status": "failed",
+    "detail": "Preflight QA failed before deploy for lucky-number-generator: functional_desktop, functional_mobile",
+    "failed_checks": [
+      "functional_desktop",
+      "functional_mobile"
+    ],
+    "diagnostic_detail": "desktop: TypeError: Cannot set properties of null (setting 'textContent') | mobile: TypeError: Cannot set properties of null (setting 'textContent')"
+  },
+  "features": [
+    "Hero pattern: split",
+    "Proof module: metrics",
+    "Design theme: Aperture Lab",
+    "Render direction: Signal Bento",
+    "Page blueprint: Briefing Board",
+    "Runtime mode: palette_generator",
+    "Generation mode: direct_html",
+    "Artifact rendered, awaiting QA and deployment"
+  ],
+  "failure_reason": "Preflight QA failed before deploy for lucky-number-generator: functional_desktop, functional_mobile",
+  "failed_at": "2026-05-23T00:43:24.665438+00:00"
+}
